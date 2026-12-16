@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Primary SEO Meta Tags -->
-    <title>Spice Garden | Authentic Indian Restaurant & Online Ordering in Uttar Pradesh</title>
+    <title>Spice Garden | Authentic Indian Restaurant &amp; Online Ordering in Uttar Pradesh</title>
     <meta name="description"
         content="Savor authentic North Indian, Mughlai, tandoori specials, and street chaat at Spice Garden in Uttar Pradesh. Order food online or book your table in seconds.">
     <meta name="keywords"
@@ -20,82 +20,35 @@
     <meta property="og:site_name" content="Spice Garden">
     <meta property="og:locale" content="en_IN">
     <meta property="og:url" content="https://spicegarden.example.com/">
-    <meta property="og:title" content="Spice Garden 🍃 — Authentic Indian Cuisine & Online Ordering">
+    <meta property="og:title" content="Spice Garden 🍃 — Authentic Indian Cuisine &amp; Online Ordering">
     <meta property="og:description"
-        content="Explore chef-curated vegetarian & non-vegetarian specials, fresh tandoori breads, and refreshing coolers. Order online or reserve a table today.">
-    <meta property="og:image"
-        content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe4_czvG18CCNsDfKsEIPr9-FyuGOdz7RSAxR8vzf2A&s=10">
+        content="Explore chef-curated vegetarian &amp; non-vegetarian specials, fresh tandoori breads, and refreshing coolers. Order online or reserve a table today.">
+    <meta property="og:image" content="images/hero-spice-garden.webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Spice Garden restaurant signature Indian dishes and warm dining ambience">
 
     <!-- X (Twitter) Card Preview -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Spice Garden 🍃 — Authentic Indian Cuisine & Online Ordering">
+    <meta name="twitter:title" content="Spice Garden 🍃 — Authentic Indian Cuisine &amp; Online Ordering">
     <meta name="twitter:description"
         content="Fresh ingredients, slow-cooked Mughlai classics, and sizzling tandoori platters. Order food online or book a table at Spice Garden.">
-    <meta name="twitter:image"
-        content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe4_czvG18CCNsDfKsEIPr9-FyuGOdz7RSAxR8vzf2A&s=10">
+    <meta name="twitter:image" content="images/hero-spice-garden.webp">
     <meta name="twitter:image:alt" content="Spice Garden restaurant signature Indian dishes">
 
     <link rel="icon" type="image/svg+xml"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍃%3C/text%3E%3C/svg%3E">
 
-    <!-- Performance Preconnects & Preloads -->
-    <link rel="preconnect" href="https://encrypted-tbn0.gstatic.com" crossorigin>
+    <!-- Performance Preconnects & Non-Render-Blocking Icon Font -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preload" as="image"
-        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe4_czvG18CCNsDfKsEIPr9-FyuGOdz7RSAxR8vzf2A&s=10"
-        fetchpriority="high">
-
-    <!-- Non-Render-Blocking Icon Font -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
         media="print" onload="this.media='all'">
     <noscript>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </noscript>
 
-    <link rel="stylesheet" href="style.css?v=2.0">
-
-    <!-- Structured Data (Local Restaurant Rich Results) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "Spice Garden",
-      "description": "Authentic Indian and Mughlai cuisine crafted with fresh ingredients, signature tandoori specials, and warm hospitality.",
-      "url": "https://spicegarden.example.com/",
-      "telephone": "+91-8171491828",
-      "email": "priyamcodingstudio@gmail.com",
-      "servesCuisine": ["Indian", "North Indian", "Mughlai", "Indo-Chinese"],
-      "priceRange": "₹₹",
-      "acceptsReservations": "True",
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "11:00",
-          "closes": "23:00"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressRegion": "Uttar Pradesh",
-        "addressCountry": "IN"
-      },
-      "sameAs": [
-        "https://instagram.com/priyam_coding_studio"
-      ]
-    }
-    </script>
+    <link rel="stylesheet" href="style.css?v=3.0">
 </head>
 
 <body>
@@ -103,7 +56,7 @@
     <header>
         <nav id="navbar" aria-label="Main navigation">
             <div class="topnav">
-                <button type="button" class="icon" onclick="myFunction()" aria-label="Toggle navigation menu"
+                <button type="button" class="icon" id="navToggleBtn" aria-label="Toggle navigation menu"
                     aria-expanded="false" aria-controls="myLinks">
                     <i class="fa fa-bars" aria-hidden="true"></i>
                 </button>
@@ -121,12 +74,12 @@
 
             <div id="myLinks">
                 <ul class="links">
-                    <li><a href="#home" onclick="myFunction(false)">Home</a></li>
-                    <li><a href="#about" onclick="myFunction(false)">About</a></li>
-                    <li><a href="#menu" onclick="myFunction(false)">Menu</a></li>
-                    <li><a href="#gallery" onclick="myFunction(false)">Gallery</a></li>
-                    <li><a href="#reservations" onclick="myFunction(false)">Book a Table</a></li>
-                    <li><a href="#contact" onclick="myFunction(false)">Contact</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservations">Reservations &amp; Inquiry</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
         </nav>
@@ -134,18 +87,18 @@
 
     <main>
         <section class="hero" id="home" aria-labelledby="hero-heading">
-            <div class="hero-content">
+            <div class="hero-content reveal-on-scroll">
                 <h1 id="hero-heading">Experience the Taste of Authentic Flavours</h1>
-                <p class="hero-subtitle">Fresh ingredients • Expert chefs • Cozy atmosphere</p>
+                <p class="hero-subtitle">Fresh ingredients &bull; Expert chefs &bull; Cozy atmosphere</p>
                 <div class="hero-buttons">
-                    <a href="#menu" class="btn btn-primary">Explore & Order</a>
+                    <a href="#menu" class="btn btn-primary">Explore &amp; Order</a>
                     <a href="#reservations" class="btn btn-secondary">Book a Table</a>
                 </div>
             </div>
         </section>
 
         <section id="about" class="about" aria-labelledby="about-heading">
-            <div class="section-container">
+            <div class="section-container reveal-on-scroll">
                 <h2 id="about-heading" class="title">Our Story</h2>
                 <p class="about-text">
                     Spice Garden is a modern restaurant serving delicious Indian and continental cuisine.
@@ -154,9 +107,9 @@
                 </p>
 
                 <div class="cards-grid">
-                    <article class="card">
+                    <article class="card reveal-on-scroll">
                         <div class="card-img-wrapper">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCLKsJvj2gIFc-lj0lzXJHjbMMMLXjxYDmDSahemS_Hg&s=10"
+                            <img src="images/fresh-ingredients.webp"
                                 alt="Farmer holding a wooden crate filled with fresh leafy greens, tomatoes, and cucumbers"
                                 loading="lazy" decoding="async" width="546" height="364">
                         </div>
@@ -165,9 +118,9 @@
                         </div>
                     </article>
 
-                    <article class="card">
+                    <article class="card reveal-on-scroll">
                         <div class="card-img-wrapper">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE3BiLTRqzFG1fRVLIkOZPKyX-RhhoRPWJOPcKSpBEPQ&s=10"
+                            <img src="images/expert-chefs.webp"
                                 alt="Team of expert chefs inspecting freshly baked artisan breads and pastries"
                                 loading="lazy" decoding="async" width="656" height="492">
                         </div>
@@ -176,9 +129,9 @@
                         </div>
                     </article>
 
-                    <article class="card">
+                    <article class="card reveal-on-scroll">
                         <div class="card-img-wrapper">
-                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu8Cf6ApisDE8E9B_zSqrbe_dU4Qi4h_Wtt5TLF66v6w&s=10"
+                            <img src="images/cozy-ambience.webp"
                                 alt="Warm, modern restaurant dining room with patterned chairs and arched windows"
                                 loading="lazy" decoding="async" width="448" height="448">
                         </div>
@@ -191,22 +144,25 @@
         </section>
 
         <section id="menu" class="special" aria-labelledby="menu-intro">
-            <p id="menu-intro" class="menu-intro">
-                Chef’s Special Menu features our most premium, hand-picked signature dishes that represent the pinnacle
-                of Indian culinary heritage.
-            </p>
+            <div class="reveal-on-scroll">
+                <p id="menu-intro" class="menu-intro">
+                    Chef’s Special Menu features our most premium, hand-picked signature dishes that represent the
+                    pinnacle
+                    of Indian culinary heritage.
+                </p>
 
-            <div class="menu-toolbar" role="region" aria-label="Filter and search menu">
-                <div class="menu-filter-group" role="group" aria-label="Dietary filter">
-                    <button type="button" class="filter-btn active" data-filter="All">All</button>
-                    <button type="button" class="filter-btn" data-filter="Veg">Veg</button>
-                    <button type="button" class="filter-btn" data-filter="Non-Veg">Non-Veg</button>
-                </div>
+                <div class="menu-toolbar" role="region" aria-label="Filter and search menu">
+                    <div class="menu-filter-group" role="group" aria-label="Dietary filter">
+                        <button type="button" class="filter-btn active" data-filter="All">All</button>
+                        <button type="button" class="filter-btn" data-filter="Veg">Veg</button>
+                        <button type="button" class="filter-btn" data-filter="Non-Veg">Non-Veg</button>
+                    </div>
 
-                <div class="menu-search-wrap">
-                    <label for="menuSearchInput" class="sr-only">Search dishes</label>
-                    <input id="menuSearchInput" type="search" class="menu-search-input"
-                        placeholder="Search dishes (e.g., Paneer, Biryani, Naan)..." autocomplete="off">
+                    <div class="menu-search-wrap">
+                        <label for="menuSearchInput" class="sr-only">Search dishes</label>
+                        <input id="menuSearchInput" type="search" class="menu-search-input"
+                            placeholder="Search dishes (e.g., Paneer, Biryani, Naan)..." autocomplete="off">
+                    </div>
                 </div>
             </div>
 
@@ -218,129 +174,58 @@
             <div id="Non-Veg" class="menu-container"></div>
         </section>
 
+        <!-- Interactive Gallery Stage + Touch Swipe + Full-Screen Lightbox -->
         <section id="gallery" class="gallery" aria-labelledby="gallery-heading">
-            <div class="gallery-container">
-                <h2 id="gallery-heading" class="title">Moments & Memories</h2>
+            <div class="gallery-container reveal-on-scroll">
+                <h2 id="gallery-heading" class="title">Moments &amp; Memories</h2>
+                <p class="gallery-subtitle">Swipe or click any photo to inspect in full-screen lightbox.</p>
 
-                <div class="gallery-grid">
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6FNpqalK4u1gBNiuBZSgC_ymcmiEcPsA9G1nfUnlZ5Q&s=10"
-                            alt="Bowl of stir-fried Veg Hakka Noodles with red and green bell peppers and spring onions"
-                            loading="lazy" decoding="async" width="540" height="540">
+                <div id="galleryStage" class="gallery-stage" aria-roledescription="carousel"
+                    aria-label="Featured restaurant gallery">
+                    <button type="button" id="stagePrevBtn" class="stage-nav-btn prev"
+                        aria-label="Previous featured photo">
+                        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+
+                    <figure id="galleryStageFigure" class="gallery-stage-figure"
+                        title="Click to open full-screen lightbox">
+                        <img id="galleryStageImg" src="" alt="" decoding="async">
+                        <figcaption id="galleryStageCaption" class="gallery-stage-caption"></figcaption>
                     </figure>
 
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPvXr-OuSPkTOIy-traYYYPN66CsicTBrDDnCB_gIj3A&s=10"
-                            alt="Crispy Samosa Chaat served in yogurt and topped with sev, tomatoes, and fresh coriander"
-                            loading="lazy" decoding="async" width="546" height="364">
-                    </figure>
-
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVE_W7o99952oR8OBHroKWrP-csBU2qQBIp9rq3FgdUA&s=10"
-                            alt="Glass mug of frothy Masala Chai surrounded by green cardamom pods, cloves, and cinnamon sticks"
-                            loading="lazy" decoding="async" width="448" height="448">
-                    </figure>
-
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOJZzlgfS33CfogmM1nbKQlgTOfi2bzufsZyTA7aqn_w&s=10"
-                            alt="Rich crimson Kashmiri Rogan Josh mutton curry served in a copper bowl" loading="lazy"
-                            decoding="async" width="679" height="452">
-                    </figure>
-
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2WHToM-vj_3aK-zas0mcM08k9dtGRCh8WXit4mp4_vg&s=10"
-                            alt="Skewered char-grilled Paneer Tikka cubes seasoned with spices and fresh herbs"
-                            loading="lazy" decoding="async" width="554" height="554">
-                    </figure>
-
-                    <figure class="gallery-item">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu8Cf6ApisDE8E9B_zSqrbe_dU4Qi4h_Wtt5TLF66v6w&s=10"
-                            alt="Warm, modern restaurant dining room with patterned chairs and arched windows"
-                            loading="lazy" decoding="async" width="448" height="448">
-                    </figure>
+                    <button type="button" id="stageNextBtn" class="stage-nav-btn next" aria-label="Next featured photo">
+                        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+                    </button>
                 </div>
+
+                <div id="galleryThumbGrid" class="gallery-grid" aria-label="Gallery thumbnails"></div>
             </div>
         </section>
 
         <section id="testimonials" class="testimonials" aria-labelledby="testimonials-heading">
-            <div class="testimonials-container">
+            <div class="testimonials-container reveal-on-scroll">
                 <h2 id="testimonials-heading" class="title">What Our Customers Say</h2>
-
-                <div class="cards-grid">
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“Amazing food and beautiful ambience. Highly recommended!”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Paras</p>
-                        </div>
-                    </article>
-
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“The food at Spice Garden is absolutely amazing! The flavors are authentic
-                                    and the service is top-notch. Highly recommend!”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Pratigya</p>
-                        </div>
-                    </article>
-
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“Best restaurant in the city. Loved the pasta!”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Priyam</p>
-                        </div>
-                    </article>
-
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“I had a wonderful dining experience at Spice Garden. The ambiance is cozy
-                                    and the staff is very friendly. Will definitely come back!”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Vansh</p>
-                        </div>
-                    </article>
-
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“Spice Garden offers a fantastic variety of dishes. The butter chicken is
-                                    my favorite! Great value for money.”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Saiyam</p>
-                        </div>
-                    </article>
-
-                    <article class="card testimonial-card">
-                        <div class="card-body">
-                            <div class="rating-stars" role="img" aria-label="Rated 5 out of 5 stars">⭐⭐⭐⭐⭐</div>
-                            <blockquote class="card-desc">
-                                <p>“Perfect place for family dinner.”</p>
-                            </blockquote>
-                            <p class="reviewer-name">— Gungun</p>
-                        </div>
-                    </article>
-                </div>
+                <div class="cards-grid"></div>
             </div>
         </section>
 
+        <!-- Table Reservation & General/Catering Inquiry Form -->
         <section id="reservations" class="reservation" aria-labelledby="reservation-heading">
-            <div class="reservation-container">
-                <h2 id="reservation-heading" class="title">Book Your Table</h2>
-                <p class="reservation-subtitle">Reserve your table in advance to avoid waiting.</p>
-                <form id="reservationForm" class="reservation-form" action="https://formspree.io/f/myejjzbq" method="POST">
+            <div class="reservation-container reveal-on-scroll">
+                <h2 id="reservation-heading" class="title">Book a Table or Send Inquiry</h2>
+                <p class="reservation-subtitle">Reserve your table in advance or ask about group &amp; catering
+                    inquiries.</p>
+                <form id="reservationForm" class="reservation-form" action="https://formspree.io/f/myejjzbq"
+                    method="POST" novalidate>
                     <input type="text" name="customer_name" placeholder="Your Name" aria-label="Your Name" required>
-                    <input type="tel" name="phone_number" placeholder="Phone Number" aria-label="Phone Number" required>
+                    <input type="tel" name="phone_number" placeholder="Phone Number (10 digits)"
+                        aria-label="Phone Number" pattern="[0-9+\-\s]{10,15}" required>
                     <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required>
+                    <select name="inquiry_type" aria-label="Request Type" required>
+                        <option value="Table Reservation" selected>Table Reservation</option>
+                        <option value="Private Dining & Catering">Private Dining &amp; Catering</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                    </select>
                     <select name="guest_count" aria-label="Number of Guests" required>
                         <option value="" disabled selected>Number of Guests</option>
                         <option value="1">1 Person</option>
@@ -350,17 +235,20 @@
                         <option value="5+">5+ People</option>
                     </select>
                     <input type="date" name="reservation_date" aria-label="Reservation Date" required>
-                    <input type="time" name="reservation_time" aria-label="Reservation Time" min="11:00" max="23:00" required>
-                    <button type="submit" id="reservationSubmitBtn" class="reservation-btn">Reserve Now</button>
+                    <input type="time" name="reservation_time" aria-label="Reservation Time" min="11:00" max="23:00"
+                        required>
+                    <textarea name="inquiry_message" rows="3" class="form-textarea"
+                        placeholder="Optional message, dietary notes, or event details..."></textarea>
+                    <button type="submit" id="reservationSubmitBtn" class="reservation-btn">Submit Request</button>
                 </form>
-                <div id="reservationConfirmation" class="order-confirmation reservation-confirmation" hidden></div>
+                <div id="reservationFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer" aria-labelledby="footer-heading">
         <div class="footer-container">
-            <h2 id="footer-heading" class="title">Contact & Info</h2>
+            <h2 id="footer-heading" class="title">Contact &amp; Info</h2>
 
             <address class="contact-section" id="contact">
                 <ul class="contact-grid">
@@ -370,7 +258,7 @@
                     </li>
                     <li>
                         <i class="fa fa-phone" aria-hidden="true"></i>
-                        <span><strong>Phone:</strong> <a href="tel:+918171491828">+91 8171491828</a></span>
+                        <span><strong>Phone:</strong> <a href="tel:+919258610418">+91 9258610418</a></span>
                     </li>
                     <li>
                         <i class="fa fa-envelope" aria-hidden="true"></i>
@@ -386,10 +274,69 @@
             </address>
 
             <div class="footer-bottom">
-                <p class="copyright">Copyright © 2026 <a href="#home">Spice Garden</a>. All rights reserved.</p>
+                <p class="copyright">Copyright &copy; 2026 <a href="#home">Spice Garden</a>. All rights reserved.</p>
             </div>
         </div>
     </footer>
+
+    <!-- Menu Item Details Modal -->
+    <div id="itemDetailsBackdrop" class="modal-backdrop" hidden></div>
+    <div id="itemDetailsModal" class="item-modal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle"
+        hidden>
+        <div class="item-modal-card">
+            <button type="button" id="closeDetailsBtn" class="modal-close-btn" aria-label="Close dish details">
+                <i class="fa fa-times" aria-hidden="true"></i>
+            </button>
+            <div class="item-modal-grid">
+                <div class="item-modal-img-wrap">
+                    <img id="detailModalImg" src="" alt="" decoding="async">
+                </div>
+                <div class="item-modal-body">
+                    <span id="detailModalBadge" class="diet-badge"></span>
+                    <h2 id="detailModalTitle"></h2>
+                    <p id="detailModalPrice" class="card-price"></p>
+                    <p id="detailModalDesc" class="card-desc"></p>
+                    <dl class="detail-specs">
+                        <div>
+                            <dt>Category</dt>
+                            <dd id="detailModalCategory"></dd>
+                        </div>
+                        <div>
+                            <dt>Spice Level</dt>
+                            <dd id="detailModalSpice"></dd>
+                        </div>
+                        <div>
+                            <dt>Prep Time</dt>
+                            <dd id="detailModalPrep"></dd>
+                        </div>
+                        <div>
+                            <dt>Key Ingredients</dt>
+                            <dd id="detailModalIngredients"></dd>
+                        </div>
+                    </dl>
+                    <div id="detailModalCartActions" class="card-actions"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full-Screen Gallery Lightbox -->
+    <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Full-screen photo viewer"
+        hidden>
+        <button type="button" id="lightboxCloseBtn" class="lightbox-close-btn" aria-label="Close lightbox">
+            <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="lightboxPrevBtn" class="lightbox-nav-btn prev" aria-label="Previous photo">
+            <i class="fa fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <figure id="lightboxStage" class="lightbox-figure">
+            <img id="lightboxImg" src="" alt="" decoding="async">
+            <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" id="lightboxNextBtn" class="lightbox-nav-btn next" aria-label="Next photo">
+            <i class="fa fa-chevron-right" aria-hidden="true"></i>
+        </button>
+    </div>
 
     <!-- Slide-Out Food Order Cart Drawer -->
     <div id="cartBackdrop" class="cart-backdrop" hidden></div>
@@ -410,7 +357,8 @@
                 <strong id="cartSubtotal">₹0</strong>
             </div>
 
-            <form id="foodOrderForm" class="cart-order-form" action="https://formspree.io/f/myejjzbq" method="POST">
+            <form id="foodOrderForm" class="cart-order-form" action="https://formspree.io/f/xdezdzep" method="POST"
+                novalidate>
                 <input type="hidden" name="order_type" value="Food Order">
                 <input type="hidden" name="order_items" id="orderItemsField">
                 <input type="hidden" name="order_total" id="orderTotalField">
@@ -419,7 +367,8 @@
                 <input id="orderCustomerName" type="text" name="customer_name" placeholder="Your Name" required>
 
                 <label for="orderPhone" class="sr-only">Phone Number</label>
-                <input id="orderPhone" type="tel" name="phone_number" placeholder="Phone Number" required>
+                <input id="orderPhone" type="tel" name="phone_number" placeholder="Phone Number (10 digits)"
+                    pattern="[0-9+\-\s]{10,15}" required>
 
                 <label for="diningMode" class="sr-only">Order Mode</label>
                 <select id="diningMode" name="dining_mode" required>
@@ -436,7 +385,7 @@
                 </button>
             </form>
 
-            <div id="orderConfirmation" class="order-confirmation" hidden></div>
+            <div id="orderConfirmation" class="form-feedback" role="status" aria-live="polite" hidden></div>
         </div>
     </aside>
 
