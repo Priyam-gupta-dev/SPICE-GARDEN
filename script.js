@@ -1208,7 +1208,30 @@ reservationForm?.addEventListener("submit", async (event) => {
 });
 
 /* =========================================================
-   9. SCROLL REVEAL OBSERVER & INITIALIZATION
+   9. BACK-TO-TOP BUTTTON
+   ========================================================= */
+const backToTopBtn = document.getElementById("backToTopBtn");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function toggleBackToTop() {
+    if (!backToTopBtn) return;
+    const shouldShow = window.scrollY > 400;
+    backToTopBtn.hidden = !shouldShow;
+    backToTopBtn.classList.toggle("visible", shouldShow);
+}
+
+window.addEventListener("scroll", toggleBackToTop, { passive: true });
+toggleBackToTop();
+
+backToTopBtn?.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth"
+    });
+});
+
+/* =========================================================
+   10. SCROLL REVEAL OBSERVER & INITIALIZATION
    ========================================================= */
 function initScrollReveal() {
     const elements = document.querySelectorAll(".reveal-on-scroll");
